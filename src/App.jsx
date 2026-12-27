@@ -51,6 +51,40 @@ const App = () => {
 
             </section>
 
+            {/* Education */}
+          <section className="education">
+
+            <div className="education">
+              <h3>EDUCATION</h3>
+              Bachelor of Science in Education (B.Sc.Ed.)
+              Ignatius Ajuru University of Education, Port Harcourt, Nigeria | 2021 – 2025
+            </div>
+          </section>
+
+
+          {/* Skills section */}
+
+          <section className="skills">
+            <h3>TECHNICAL SKILLS</h3>
+
+            <ul className="skillLists">
+
+              <li> Frontend Technologies: HTML5, CSS3, JavaScript (ES6+), React.js, TypeScript
+              </li>
+
+              <li>
+                Design: Figma
+              </li>
+
+              <li>
+                Development Tools & Concepts: Git, GitHub, GitHub Pages, Netlify, Component-Based Architecture
+
+              </li>
+            </ul>
+
+          </section>
+
+
 
           </main>
 
