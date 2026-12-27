@@ -37,6 +37,20 @@ const App = () => {
               <a href=" https://docs.google.com/document/d/1WL2lvGM7kmafsN558krOyflMEKF6W2km3xTnCc84DoE/export?format=pdf">Download CV</a>{" "}
             </section>
 
+            <section className="about">
+
+              <div className="about">
+
+                <h3>PROFESSIONAL SUMMARY</h3>
+
+                <div className="aboutPara">
+                  Detail-oriented Junior Frontend Developer with a strong foundation in HTML5, CSS3, JavaScript (ES6+) React.js, and TypeScript. Skilled at turning Figma designs into responsive, interactive web applications with dynamic state management and local storage persistence. Proven ability to build clean, user-friendly products and take them from concept to deployment.
+                </div>
+
+              </div>
+
+            </section>
+
 
           </main>
 
