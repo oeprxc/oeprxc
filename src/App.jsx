@@ -4,20 +4,44 @@ import './App.css'
 const App = () => {
   return (
     <>
+
       <div className="container">
-        <div className="contentContainer">
+        <div className="card">
 
           <header>
             <div className="navBar">
-
               <a href={import.meta.env.VITE_GITHUB_URL} target="_blank" rel="noopener noreferrer"><FaGithub size={30} /></a>
 
               <a href={import.meta.env.VITE_LINKEDIN_URL} target="_blank" rel="noopener noreferrer"><FaLinkedin size={30} /></a>
 
               <a href={import.meta.env.VITE_EMAIL} target="_blank"><FaEnvelope size={30} /></a>
             </div>
-
           </header>
+
+          <main>
+
+            <section className="hero">
+              <h1>Precious Emmanuel O.</h1>
+
+              <div className="title">
+                <h2>
+                  Junior Frontend Developer
+                </h2>
+              </div>
+
+              <div className="heroPara">
+                Port Harcourt, River State, Nigeria.
+              </div>
+
+              {/* Download CV:{" "} */}
+              <a href=" https://docs.google.com/document/d/1WL2lvGM7kmafsN558krOyflMEKF6W2km3xTnCc84DoE/export?format=pdf">Download CV</a>{" "}
+            </section>
+
+
+          </main>
+
+
+
 
         </div>
       </div>
