@@ -47,8 +47,8 @@ const App = () => {
                 Port Harcourt, River State, Nigeria.
               </div>
 
-              {/* Download CV:{" "} */}
-              <a href=" https://docs.google.com/document/d/1WL2lvGM7kmafsN558krOyflMEKF6W2km3xTnCc84DoE/export?format=pdf">Download CV</a>{" "}
+              {/* Download CV:*/}                   
+               <a href=" https://docs.google.com/document/d/1WL2lvGM7kmafsN558krOyflMEKF6W2km3xTnCc84DoE/export?format=pdf">Download CV </a>
             </section>
 
             <section className="about">

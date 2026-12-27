@@ -101,3 +101,22 @@ li::marker {
   outline: 3px solid white;
   outline-offset: 2px;
 }
+
+@media only screen and (max-width: 768px) {
+  .card {
+    width: 100%;
+    padding: 1rem;
+  }
+
+  .navBar {
+    width: 100%;
+  }
+
+  .container {
+    padding-top: 8rem;
+  }
+
+  a {
+    color: blue;
+  }
+}
