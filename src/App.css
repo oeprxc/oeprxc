@@ -42,7 +42,7 @@ section + section {
 
 h1,
 h2 {
-  line-height: 1.2;
+  line-height: 1.1;
 }
 
 /* Skills */
@@ -53,4 +53,27 @@ ul {
 
 li::marker {
   font-size: 2rem;
+}
+
+.project1,
+.project2,
+.project3,
+.project4 {
+  margin-bottom: 2rem;
+  /* line-height: 1.5; */
+}
+
+@media (hover: hover) {
+  a {
+    text-decoration: none;
+    text-decoration-color: transparent;
+    transition: text-decoration-color 0.3s ease;
+    color: blue;
+  }
+
+  a:hover {
+    text-decoration: underline;
+    text-decoration-color: currentColor;
+    color: blue;
+  }
 }

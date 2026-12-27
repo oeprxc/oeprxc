@@ -52,37 +52,149 @@ const App = () => {
             </section>
 
             {/* Education */}
-          <section className="education">
+            <section className="education">
 
-            <div className="education">
-              <h3>EDUCATION</h3>
-              Bachelor of Science in Education (B.Sc.Ed.)
-              Ignatius Ajuru University of Education, Port Harcourt, Nigeria | 2021 – 2025
-            </div>
-          </section>
+              <div className="education">
+                <h3>EDUCATION</h3>
+                Bachelor of Science in Education (B.Sc.Ed.)
+                Ignatius Ajuru University of Education, Port Harcourt, Nigeria | 2021 – 2025
+              </div>
+            </section>
 
 
-          {/* Skills section */}
+            {/* Skills section */}
 
-          <section className="skills">
-            <h3>TECHNICAL SKILLS</h3>
+            <section className="skills">
+              <h3>TECHNICAL SKILLS</h3>
 
-            <ul className="skillLists">
+              <ul className="skillLists">
 
-              <li> Frontend Technologies: HTML5, CSS3, JavaScript (ES6+), React.js, TypeScript
-              </li>
+                <li> Frontend Technologies: HTML5, CSS3, JavaScript (ES6+), React.js, TypeScript
+                </li>
 
-              <li>
-                Design: Figma
-              </li>
+                <li>
+                  Design: Figma
+                </li>
 
-              <li>
-                Development Tools & Concepts: Git, GitHub, GitHub Pages, Netlify, Component-Based Architecture
+                <li>
+                  Development Tools & Concepts: Git, GitHub, GitHub Pages, Netlify, Component-Based Architecture
 
-              </li>
-            </ul>
+                </li>
+              </ul>
 
-          </section>
+            </section>
+
+            {/* Project section */}
+
+            <section className="projects">
+              <h3 style={{ textTransform: "uppercase" }}>Projects</h3>
+
+              <div className="project1">
+                <h4>Personal Frontend Blog Platform</h4>
+                <p>React.js, CSS3, LocalStorage</p>
+                <p>
+                  Live Demo: {""}
+                  <a href="https://oeprxc.github.io/blog/" target="_blank" rel="noopener noreferrer"> oeprxc.github.io/blog/</a>
+                </p>
+
+                <p>
+                  View Repo: {""}
+                  <a href="https://github.com/oeprxc/blog" target="_blank" rel="noopener noreferrer">github.com/oeprxc/blog</a>
+                </p>
+                <ul>
+
+                  <li> Developed a responsive single-page blog platform featuring a full post editor supporting custom titles, topics, cover images, and draft saving.
+                  </li>
+
+                  <li>Built dynamic topic filtering using interactive chips (HTML, CSS, JavaScript, React) alongside live post counters per category.
+                  </li>
+
+                  <li> Implemented client-side routing so each article opens on its own dedicated URL, paired with smart delete protection for user-generated content.
+                  </li>
+
+                </ul>
+              </div>
+
+              <div className="project2">
+                <h4>Course Goals Tracker</h4>
+                <p>React, TypeScript, CSS3, LocalStorage</p>
+                <p>
+                  Live Demo: {""}
+                  <a href="https://oeprxc.github.io/course-goals/" target="_blank" rel="noopener noreferrer">oeprxc.github.io/course-goals/</a>
+                </p>
+
+                <p>
+                  View Repo: {""}
+                  <a href="https://github.com/oeprxc/course-goals" target="_blank" rel="noopener noreferrer">github.com/oeprxc/course-goals</a>
+                </p>
+                <ul>
+
+                  <li>Built a responsive course goal management application with React and TypeScript to create, organize, and track learning objectives with titles and summaries.
+                  </li>
+
+                  <li>Engineered form validation with field-level error feedback, input trimming, and confirmation-guarded deletion for safe state management.
+                  </li>
+
+                  <li> Implemented an adaptive grid layout (two columns on desktop, single column on mobile) with clean empty-state handling and text-overflowing wrapping.
+                  </li>
+
+                </ul>
+              </div>
+
+              <div className="project3">
+                <h4>Lume Jewels – E-Commerce Storefront</h4>
+                <p>React.js, Figma, CSS3</p>
+                <p>
+                  Live Demo: {""}
+                  <a href="https://oeprxc.github.io/lume-jewels/" target="_blank" rel="noopener noreferrer"> oeprxc.github.io/lume-jewels/</a>
+                </p>
+
+                <p>
+                  View Repo: {""}
+                  <a href="https://github.com/oeprxc/lume-jewels" target="_blank" rel="noopener noreferrer">github.com/oeprxc/lume-jewels</a>
+                </p>
+                <ul>
+
+                  <li>Designed an end-to-end minimal luxury jewelry e-commerce concept in Figma, progressing from moodboards and wireframes to high-fidelity desktop, tablet, and mobile prototypes.
+                  </li>
+
+                  <li>Translated the Figma design system into a responsive React storefront featuring clean product showcases and modern UI aesthetics.
+                  </li>
+
+                  <li>
+                    Implemented multi-page navigation with React Router and built interactive checkout form validation with custom error handling.
+                  </li>
+                </ul>
+              </div>
+
+              <div className="project4">
+                <h4>MyNotes – Task &amp; Note Management App</h4>
+                <p>React.js, JavaScript, LocalStorage</p>
+                <p>
+                  Live Demo: {""}
+                  <a href="https://oeprxc.github.io/my-notes-app/" target="_blank" rel="noopener noreferrer">oeprxc.github.io/my-notes-app/</a>
+                </p>
+
+                <p>
+                  View Repo: {""}
+                  <a href="https://github.com/oeprxc/my-notes-app" target="_blank" rel="noopener noreferrer">github.com/oeprxc/my-notes-app</a>
+                </p>
+                <ul>
+
+                  <li>Created a lightweight note-taking application with full CRUD functionality displayed in a clean card grid.
+                  </li>
+
+                  <li>Integrated localStorage data persistence to retain user notes across browser sessions and page refreshes.
+                  </li>
+
+                  <li>
+                    Built client-side form validation and responsive CSS layouts to ensure smooth note creation and editing across devices.
+                  </li>
+
+                </ul>
+              </div>
+
+            </section>
 
 
 
