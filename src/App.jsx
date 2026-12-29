@@ -210,31 +210,6 @@ const App = () => {
 
             </section>
 
-            <section className="cert">
-              <h3>CERTIFICATIONS</h3>
-
-              <ul>
-
-                <li>
-                  React & TypeScript The Practical Guide – Udemy (<span className="italic">Instructor: Maximilian Schwarzmuller</span>) | December 2026
-                </li>
-
-                <li>
-                  Figma UI UX Design Essentials – Udemy (<span className="italic">Instructor: Daniel Walter Scott</span>) | October 2026
-                </li>
-
-                <li>
-                  Ultimate Web Development Course 2026 - Build Modern Websites – Udemy (<span className="italic">Instructor: Haris Ali Khan</span>) | September 2026
-                </li>
-
-                <li>
-                  Frontend Development Certificate – PercorsoTech (<span className="italic">Hands-on training in HTML, CSS, and JavaScript</span>) | May 2026
-                </li>
-
-              </ul>
-
-            </section>
-
           </main>
 
           {showTop && (

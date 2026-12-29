@@ -24,7 +24,7 @@
   width: 55%;
   transform: translateX(-50%);
   z-index: 100;
-  background-color: rgba(255, 255, 255, 0.953);
+  background-color: white;
 }
 
 .navBar a {
