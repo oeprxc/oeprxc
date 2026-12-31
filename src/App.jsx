@@ -104,28 +104,28 @@ const App = () => {
               <h3 style={{ textTransform: "uppercase" }}>Projects</h3>
 
               <div className="project1">
-                <h4>Personal Frontend Blog Platform</h4>
-                <p>React.js, CSS3, LocalStorage</p>
+                <h4>Lume Jewels – E-Commerce Storefront</h4>
+                <p>React.js, Figma, CSS3</p>
                 <p>
                   Live Demo: {""}
-                  <a href="https://oeprxc.github.io/blog/" target="_blank" rel="noopener noreferrer"> oeprxc.github.io/blog/</a>
+                  <a href="https://oeprxc.github.io/lume-jewels/" target="_blank" rel="noopener noreferrer"> oeprxc.github.io/lume-jewels/</a>
                 </p>
 
                 <p>
                   View Repo: {""}
-                  <a href="https://github.com/oeprxc/blog" target="_blank" rel="noopener noreferrer">github.com/oeprxc/blog</a>
+                  <a href="https://github.com/oeprxc/lume-jewels" target="_blank" rel="noopener noreferrer">github.com/oeprxc/lume-jewels</a>
                 </p>
                 <ul>
 
-                  <li> Developed a responsive single-page blog platform featuring a full post editor supporting custom titles, topics, cover images, and draft saving.
+                  <li>Designed an end-to-end minimal luxury jewelry e-commerce concept in Figma, progressing from moodboards and wireframes to high-fidelity desktop, tablet, and mobile prototypes.
                   </li>
 
-                  <li>Built dynamic topic filtering using interactive chips (HTML, CSS, JavaScript, React) alongside live post counters per category.
+                  <li>Translated the Figma design system into a responsive React storefront featuring clean product showcases and modern UI aesthetics.
                   </li>
 
-                  <li> Implemented client-side routing so each article opens on its own dedicated URL, paired with smart delete protection for user-generated content.
+                  <li>
+                    Implemented multi-page navigation with React Router and built interactive checkout form validation with custom error handling.
                   </li>
-
                 </ul>
               </div>
 
@@ -156,28 +156,28 @@ const App = () => {
               </div>
 
               <div className="project3">
-                <h4>Lume Jewels – E-Commerce Storefront</h4>
-                <p>React.js, Figma, CSS3</p>
+                <h4>Personal Frontend Blog Platform</h4>
+                <p>React.js, CSS3, LocalStorage</p>
                 <p>
                   Live Demo: {""}
-                  <a href="https://oeprxc.github.io/lume-jewels/" target="_blank" rel="noopener noreferrer"> oeprxc.github.io/lume-jewels/</a>
+                  <a href="https://oeprxc.github.io/blog/" target="_blank" rel="noopener noreferrer"> oeprxc.github.io/blog/</a>
                 </p>
 
                 <p>
                   View Repo: {""}
-                  <a href="https://github.com/oeprxc/lume-jewels" target="_blank" rel="noopener noreferrer">github.com/oeprxc/lume-jewels</a>
+                  <a href="https://github.com/oeprxc/blog" target="_blank" rel="noopener noreferrer">github.com/oeprxc/blog</a>
                 </p>
                 <ul>
 
-                  <li>Designed an end-to-end minimal luxury jewelry e-commerce concept in Figma, progressing from moodboards and wireframes to high-fidelity desktop, tablet, and mobile prototypes.
+                  <li> Developed a responsive single-page blog platform featuring a full post editor supporting custom titles, topics, cover images, and draft saving.
                   </li>
 
-                  <li>Translated the Figma design system into a responsive React storefront featuring clean product showcases and modern UI aesthetics.
+                  <li>Built dynamic topic filtering using interactive chips (HTML, CSS, JavaScript, React) alongside live post counters per category.
                   </li>
 
-                  <li>
-                    Implemented multi-page navigation with React Router and built interactive checkout form validation with custom error handling.
+                  <li> Implemented client-side routing so each article opens on its own dedicated URL, paired with smart delete protection for user-generated content.
                   </li>
+
                 </ul>
               </div>
 
